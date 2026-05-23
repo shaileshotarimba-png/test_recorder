@@ -1,0 +1,6 @@
+streamlit
+streamlit-webrtc
+google-genai
+faster-whisper
+av
+numpy
